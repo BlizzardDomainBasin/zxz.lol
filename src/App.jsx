@@ -167,7 +167,7 @@ export default function ComingSoon() {
       <main className="relative z-10 min-h-screen flex flex-col items-center justify-center text-center px-6 pointer-events-none">
         <motion.div variants={containerVariants} initial="hidden" animate="show" className="flex flex-col items-center">
           <motion.h1 variants={itemVariants} className="font-vk text-6xl md:text-[96px] leading-[1.05] font-medium tracking-tighter mb-6 text-transparent bg-clip-text bg-gradient-to-b from-white via-white to-white/40">
-            Z²
+            ZxZ
           </motion.h1>
           <motion.p variants={itemVariants} className="text-lg md:text-2xl text-zinc-400 font-light tracking-wide font-mono h-8">
             <TypeWriter text="coming soon..." />
