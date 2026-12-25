@@ -170,7 +170,7 @@ export default function ComingSoon() {
             ZxZ
           </motion.h1>
           <motion.p variants={itemVariants} className="text-lg md:text-2xl text-zinc-400 font-light tracking-wide font-mono h-8">
-            <TypeWriter text="coming soon..." />
+            <TypeWriter text="@codecvt" />
           </motion.p>
         </motion.div>
       </main>
